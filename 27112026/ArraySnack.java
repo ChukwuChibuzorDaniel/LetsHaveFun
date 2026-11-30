@@ -96,7 +96,7 @@ public class ArraySnack{                            //ARRAY SNACK CLASS
     }
     
     
-    public static void sumElementsInArray(int[]numbers, int count){
+    public static void sumElementsInArray(int[]numbers, int count){   //METHOD FOR QUESTION 8
     int sumForLoop=0;
     int sumWhileLoop=0;
     int sumDoWhileLoop=0;
@@ -264,8 +264,9 @@ public class ArraySnack{                            //ARRAY SNACK CLASS
     String resultQuestionSeven = isPalindrome(names, countOne);   //ANSWER TO QUESTION 7
     System.out.printf("%s%n", resultQuestionSeven);
     
+    //Question 8: Using For-loop, While-loop and Do-While loop to sum elements in an array
     System.out.println();
-    sumElementsInArray(numbers, count);
+    sumElementsInArray(numbers, count);   //ANSWER TO QUESTION 8
     System.out.println();
     
     
